@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: gwlab-api
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install ".[api]"
+    startCommand: uvicorn gwlab.api.app:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/status
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.5
+      - key: GWLAB_ENV
+        value: production
+      - key: GWLAB_CORS_ORIGINS
+        sync: false

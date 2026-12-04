@@ -1062,7 +1062,10 @@ def get_experiments_explorer(
             "summary": (
                 "Retained in Stage 6D closeout purely as a proposed future diagnostic; not executed."
             ),
-            "artifact_path": "reports/WP6_Stage6D_Sampler_Repeatability_Design_and_Resource_Review.md",
+            "artifact_path": (
+                "Original Stage 6D design document not retained in repository "
+                "(summarized in reports/GWLab_Complete_Scientific_Report.pdf)"
+            ),
         },
         {
             "stage_id": "model_3_student_t",
@@ -1073,7 +1076,10 @@ def get_experiments_explorer(
             "summary": (
                 "Frozen and not approved for production inference following Stage 5F/5G.5 review."
             ),
-            "artifact_path": "reports/WP6_Stage5G5_Scientific_Synthesis_and_Decision_Report.md",
+            "artifact_path": (
+                "Original Stage 5G.5 synthesis document not retained in repository "
+                "(summarized in reports/GWLab_Complete_Scientific_Report.pdf)"
+            ),
         },
     ]
 

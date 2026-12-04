@@ -35,6 +35,10 @@ def test_experiments_explorer_valid_artifacts_and_comparison():
     assert stages["stage_6c_run_b"]["status"] == "Unexecuted"
     assert stages["seed_8301"]["status"] == "Proposed"
     assert stages["model_3_student_t"]["status"] == "Frozen / Specified"
+    assert "not retained in repository" in stages["seed_8301"]["artifact_path"]
+    assert "not retained in repository" in stages["model_3_student_t"]["artifact_path"]
+    assert stages["seed_8301"]["artifact_path"] != "reports/GWLab_Complete_Scientific_Report.pdf"
+    assert stages["model_3_student_t"]["artifact_path"] != "reports/GWLab_Complete_Scientific_Report.pdf"
 
 
 def test_experiments_explorer_api_endpoint():
